@@ -1,2 +1,2 @@
 // Berths at the quay
-module.exports = 12;
+module.exports = 14;
